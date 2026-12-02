@@ -236,5 +236,6 @@ If you find our work useful, please consider citing our project:
     author={The FlagOS contributors},
     year={2026}
 }
+```
 
 **Join us in building the future of AI system software! 🚀**
