@@ -223,4 +223,17 @@ FlagOS由芯片制造、系统软件和AI研究领域的领先组织联合支持
 
 ---
 
+## 引用
+
+如果您觉得我们的工作有帮助, 请引用我们的项目:
+
+```
+@misc{flagos2026,
+    title={FlagOS: A Unified, Open-Source AI System Software Stack.},
+    url={FlagOS},
+    journal={GitHub},
+    author={The FlagOS contributors},
+    year={2026}
+}
+
 **加入我们，共同构建AI系统软件的未来！🚀**

@@ -224,4 +224,17 @@ FlagOS is jointly supported by leading organizations in chip manufacturing, syst
 
 ---
 
+## Citation
+
+If you find our work useful, please consider citing our project:
+
+```
+@misc{flagos2026,
+    title={FlagOS: A Unified, Open-Source AI System Software Stack.},
+    url={FlagOS},
+    journal={GitHub},
+    author={The FlagOS contributors},
+    year={2026}
+}
+
 **Join us in building the future of AI system software! 🚀**
