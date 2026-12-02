@@ -235,5 +235,6 @@ FlagOS由芯片制造、系统软件和AI研究领域的领先组织联合支持
     author={The FlagOS contributors},
     year={2026}
 }
+```
 
 **加入我们，共同构建AI系统软件的未来！🚀**
